@@ -52,6 +52,12 @@ attach secret values, private records or unredacted security logs as evidence.
 
 ## Pull requests
 
+Group compatible tasks into one coherent work package with a shared acceptance
+boundary and integration owner. Link its existing issue/Conductor scope, identify
+writer paths and exclusions, and keep review repairs on that candidate. Record a
+reason when a dependent task needs its own receiving PR. Preserve local policy;
+do not turn a work package into another readiness ledger or a waiver of checks.
+
 Use the PR template to explain the problem, resulting behaviour, linked work,
 validation and compatibility implications. Keep unrelated changes separate and
 preserve repository-specific extensions when adopting shared standards.

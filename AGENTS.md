@@ -12,6 +12,28 @@ Repository defaults:
 - use Codecov OIDC only where executable tests produce real coverage;
 - never commit credentials or sensitive data.
 
+## Work-package delivery
+
+Use a coherent, independently receivable work package as the delivery unit.
+Inspect current main, related PRs and path ownership before starting a branch.
+Extend an existing compatible candidate, keeping logical commits and review
+repairs together. A task, milestone, experiment or receipt does not need its own
+PR. Separate work where acceptance, access, ownership, rollback or a required
+producer/consumer receiving boundary differs.
+
+Assign one integrator and one writer per overlapping path. Contributors return
+bounded changes and actual results; reviewers are read-only. Keep the existing
+Conductor as the planning authority, one mutable readiness record and generated
+summaries. Load stable rules plus the selected package's context; preserve dated
+decisions separately. Do not overwrite local instructions or another candidate.
+
+Use the [central work-package standard](https://github.com/edithatogo/repository-standards/blob/main/docs/work-package-standard.md)
+when adopting the versioned manifest and deterministic resolver. Adoption is
+repository-owned; this default does not add a mandatory tool, workflow, approval
+or blanket readiness gate. Measure PR/CI effort per accepted capability and
+context actually loaded. Source checks and smaller packets alone do not prove
+maintenance savings, deployment or scientific acceptance.
+
 ## Validation
 
 Read the receiving repository's README, contribution guidance and Conductor

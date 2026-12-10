@@ -8,6 +8,10 @@ focused and explain material design decisions.
 Link the relevant issue, contract or Conductor track. Use a closing keyword only
 when this PR completes that issue's acceptance criteria.
 
+For coordinated work, identify the work package, integration owner and affected
+writer paths. Explain any acceptance boundary requiring a separate PR; keep
+compatible tasks and review repairs in this candidate.
+
 ## Validation
 
 Record the commands actually run, relevant runtime/toolchain versions and
