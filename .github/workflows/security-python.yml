@@ -26,10 +26,11 @@ jobs:
           persist-credentials: false
       - name: Evaluate frozen Python rules
         id: static
-        uses: edithatogo/repository-standards/.github/actions/security-static@367159d31d912fcb034ee1bd8387b00f7dee035a
+        uses: edithatogo/repository-standards/.github/actions/security-static@8fef4d7c22ef3e1b8232042e1bb0699f83a5e280
         with:
           profile: python-security
           public-paths: 'false'
+          enforce-admitted: 'true'
       - name: Require complete scanner execution
         env:
           SCAN_EXIT: ${{ steps.static.outputs.exit-code }}
